@@ -9,19 +9,17 @@ with open("program.txt") as p:
             if not char == "\n":
                 chars[char] += 1
 
-
+if chars["r"] > 0:
+    distance = 6
 
 for color in colors:
     while chars[color] > 1:
         distance += 6
         chars[color] -= 1
-    print(distance)
-
 
 for c in colors:
     if not chars[c] == 0:
         distance += (chars[c] - 1) * 6
-
 
 while current_index > 0:
     steps = 5
