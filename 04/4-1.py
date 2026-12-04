@@ -43,6 +43,3 @@ instructions = 0
 for code in barcodes:
     instructions += find_sequences(code)
 print(instructions)
-
-            
-
