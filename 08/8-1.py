@@ -1,8 +1,8 @@
 seed = "rbpvndfg"
-start = 1626
+start = 1000000000000001626
 length = 16
 
-string = seed
+string = bytearray(seed, "ascii")
 i = 0
 
 while len(string) < start + length:
